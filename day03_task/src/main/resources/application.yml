@@ -1,0 +1,22 @@
+teacher:
+  name: 张三
+  gender: 男
+  age: 20
+  studentList:
+    - name: 李四
+      gender: 男
+      age: ${random.int(15,18)}
+      map:
+        - chinese: ${random.int(80,90)}
+        - math: ${random.int(70,80)}
+        - english: ${random.int(90,100)}
+    - name: 王五
+      gender: 女
+      age: ${random.int(15,18)}
+      map:
+        - chinese: ${random.int(80,90)}
+        - math: ${random.int(70,80)}
+        - english: ${random.int(90,100)}
+spring:
+  profiles:
+    active: dev
