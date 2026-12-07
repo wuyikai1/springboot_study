@@ -1,0 +1,33 @@
+sysUser: 张三
+age: 20
+
+
+
+com:
+  xzit:
+    model:
+      users:
+        name: 李四
+        gender: 男
+        age: 12
+        money: 21
+        birth: 1999/12/12
+        likes:
+          - 打球
+          - 游泳
+          - 游戏
+        list: [aa,bb,cc]
+        set: [XXX,YYY,zzz]
+        map:
+          k1: v1
+          k2: v2
+        map2: [ k1: v1,k2: v2,k3: v3]
+        stuList:
+          - name: 学生1
+            age: 12
+          - name: 学生2
+            age: 21
+spring:
+  profiles:
+    active: dev
+

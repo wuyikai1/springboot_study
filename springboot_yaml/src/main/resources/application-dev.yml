@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+user:
+  customer:
+    url: localhost:${server.port}
+
+teacher:
+  id: ${random.uuid}
+  age: ${random.int(30,50)}
